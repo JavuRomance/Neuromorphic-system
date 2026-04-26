@@ -1,0 +1,43 @@
+Public-safe compliance categories
+
+Functional:
+- neuron dynamics
+- refractory period
+- synapse propagation
+- plasticity potentiation/depression
+
+Cognitive/fabric-level:
+- divergent response
+- pattern retention
+- abstract-region activation
+- learning delta
+- barrier/refusal response
+- belief revision
+- social negotiation
+- continual learning recall
+
+Performance:
+- throughput
+- scalability
+- determinism
+- long-run stability/reliability
+
+Compliance:
+- blueprint loading
+- ROM profile compatibility/loading
+- structural hooks
+- report format
+- grounded semantics
+- resource priority
+
+Security:
+- mimicry containment
+- adversarial spike suppression
+- value-drift recovery
+- attestation response
+- side-channel damping
+
+Boundary:
+- full procedures and executable compliance assets remain private.
+- target signoff requires target-side logs and countersigned evidence.
+

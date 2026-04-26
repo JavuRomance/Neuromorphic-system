@@ -1,0 +1,32 @@
+Public-safe hardware release boundary
+
+Current position:
+- foundry-neutral implementation-facing semiconductor collateral exists in the private package
+- package/report-set audit status: PASS
+- target implementation signoff: PENDING
+
+Public structural envelope:
+- regions: 24
+- populations: 174
+- projections: 3317
+- logical neurons: 238404267875
+- ROM tables: 17
+- ROM profile size: 4992 bytes
+- numeric format: signed Q8.8 fixed-point
+
+Not included in the public preview:
+- full RTL
+- full memory images
+- full netlist
+- full wiring map
+- full ROM payloads
+- PDK binding
+- standard-cell binding
+- SRAM/ROM hard macro binding
+- padframe
+- UPF/CPF
+- routed database
+- parasitics
+- STA/IR/EM/DRC/LVS reports
+- GDSII/OASIS
+

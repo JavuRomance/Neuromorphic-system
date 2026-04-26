@@ -1,0 +1,28 @@
+Public-safe simulator metrics summary
+
+Long-run stability profile:
+- duration_ticks: 100000
+- drift_score: 0.0436
+- saturation_ratio: 0.000000
+- uptime_ticks: 100000
+- throughput_ticks_per_sec: 153.77
+
+Long-run learning profile:
+- duration_ticks: 100000
+- drift_score: 0.0435
+- saturation_ratio: 0.000026
+- uptime_ticks: 100000
+- throughput_ticks_per_sec: 140.39
+
+ROM robustness:
+- projections parsed: 3317
+- worst drift_score: 0.043600
+- worst saturation_ratio: 0.000026
+- minimum uptime_ticks observed: 100000
+- robustness score: 79.4/100
+- verdict: PASS
+
+Boundary:
+- raw telemetry, state dumps, simulator source, ROM payloads, RTL, and production handoff files are private.
+- target implementation signoff remains Gate B and requires target-side evidence.
+

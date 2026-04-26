@@ -26,6 +26,9 @@ Javu is not a conventional AI accelerator and not a matrix engine. The public-sa
 - ROM tables: 17
 - ROM format: ROM0, version 1
 - Core artifact audit: PASS
+- Simulator/report-set evidence: PASS at package level
+- Capability simulator summary: included
+- Target implementation signoff: PENDING
 
 ## Best-Fit Positioning
 
@@ -42,4 +45,3 @@ That wording is deliberately precise. It says biologically inspired and neuromor
 3. Confidential review: only under NDA or equivalent written confidentiality.
 4. Technical diligence: limited access to private source-of-truth artifacts.
 5. Patent/commercialization path: triggered only after serious diligence.
-
