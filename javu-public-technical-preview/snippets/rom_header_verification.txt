@@ -1,0 +1,27 @@
+Public-safe ROM header verification
+
+ROM binary family:
+- rom_tables.bin
+- rom_tables_learning.bin
+
+Header check:
+- magic: ROM0
+- version: 1
+- table_count: 17
+- stability size: 4992 bytes
+- learning size: 4992 bytes
+
+First 16 bytes of rom_tables.bin:
+00000000  52 4F 4D 30 01 00 00 00 11 00 00 00 00 00 00 00
+
+Interpretation:
+- 52 4F 4D 30 = "ROM0"
+- 01 00 00 00 = version 1
+- 11 00 00 00 = 17 tables
+
+Private package audit status:
+- rom_stability_header: PASS
+- rom_learning_header: PASS
+- rom_stability_size: PASS
+- rom_learning_size: PASS
+

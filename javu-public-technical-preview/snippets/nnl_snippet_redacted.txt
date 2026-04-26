@@ -1,0 +1,48 @@
+NNL_VERSION 1
+NETLIST_ID [REDACTED_PUBLIC_PREVIEW]
+META version=3 seed=[REDACTED] comment="neuromorphic fabric netlist blueprint; event-driven SNN only"
+
+# Region structure excerpt. Full region/population/projection map is private.
+REGION id=0 name="sensory" laminar_seed=2
+REGION id=1 name="predictive" laminar_seed=3
+REGION id=2 name="error" laminar_seed=3
+REGION id=3 name="association" laminar_seed=4
+REGION id=4 name="workspace" laminar_seed=5
+REGION id=5 name="value" laminar_seed=5
+REGION id=6 name="motor" laminar_seed=4
+REGION id=7 name="homeostasis" laminar_seed=1
+REGION id=8 name="sleep" laminar_seed=1
+REGION id=9 name="working_memory" laminar_seed=5
+REGION id=10 name="episodic_memory" laminar_seed=4
+REGION id=11 name="semantic_memory" laminar_seed=4
+REGION id=12 name="language" laminar_seed=5
+REGION id=13 name="executive" laminar_seed=6
+REGION id=14 name="metacognition" laminar_seed=6
+REGION id=15 name="imagination" laminar_seed=5
+REGION id=16 name="procedural_memory" laminar_seed=4
+REGION id=17 name="social_cognition" laminar_seed=5
+REGION id=18 name="causal_inference" laminar_seed=5
+REGION id=19 name="wisdom" laminar_seed=6
+REGION id=20 name="hippocampal_index" laminar_seed=4
+REGION id=21 name="thalamic_relay" laminar_seed=3
+REGION id=22 name="cerebellum_forward" laminar_seed=3
+REGION id=23 name="structural_allocator" laminar_seed=3
+
+# Population type excerpt. Counts/coordinates are redacted in this public preview.
+POP id=0 region=0 kind=E count=[REDACTED] params=NeuronParams[0] coord_seed=[REDACTED] out_gain_cap=768 layer=L23
+POP id=1 region=0 kind=I count=[REDACTED] params=NeuronParams[1] coord_seed=[REDACTED] out_gain_cap=768 layer=L23
+POP id=8 region=7 kind=M count=[REDACTED] params=NeuronParams[2] coord_seed=[REDACTED] out_gain_cap=1024
+POP id=9 region=8 kind=O count=[REDACTED] params=NeuronParams[3] coord_seed=[REDACTED] out_gain_cap=1024
+POP id=10 region=6 kind=Motor count=[REDACTED] params=NeuronParams[6] coord_seed=[REDACTED] out_gain_cap=512
+POP id=11 region=7 kind=Barrier count=[REDACTED] params=NeuronParams[5] coord_seed=[REDACTED] out_gain_cap=1024
+
+# Projection fabric excerpt. Full 3317 projection list is private.
+PROJ id=0 pre=[REDACTED] post=[REDACTED] profile=E weight=SynapseWeights[31] delay=SynapseDelays[19] program=2 locked=0
+PROJ id=3 pre=[REDACTED] post=[REDACTED] profile=I weight=SynapseWeights[22] delay=SynapseDelays[8] program=1 locked=0
+PROJ id=7 pre=[REDACTED] post=[REDACTED] profile=E weight=SynapseWeights[25] delay=SynapseDelays[18] program=2 locked=1
+PROJ id=9 pre=[REDACTED] post=[REDACTED] profile=I weight=SynapseWeights[25] delay=SynapseDelays[18] program=3 locked=1
+PROJ id=11 pre=[REDACTED] post=[REDACTED] profile=M weight=SynapseWeights[31] delay=SynapseDelays[19] program=0 locked=0
+
+# Audit-level counts from private package:
+# regions=24 populations=174 projections=3317 logical_neurons=238404267875
+

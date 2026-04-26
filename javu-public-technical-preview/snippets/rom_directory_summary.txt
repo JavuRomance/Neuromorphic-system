@@ -1,0 +1,30 @@
+Public-safe ROM directory summary
+
+ROM_TABLES_VERSION 1
+FLOATS_ALLOWED 0
+ROM_FILE rom_tables.bin
+
+Tables:
+01. NeuronParams
+02. SynapseWeights
+03. SynapseDelays
+04. PlasticityPair
+05. PlasticityTriplet
+06. Eligibility
+07. ThreeFactor
+08. Homeostasis
+09. MetaPlasticity
+10. OscillatorParams
+11. ValueAttractor
+12. NoiseParams
+13. DevelopmentalGrowth
+14. SleepParams
+15. ConstraintParams
+16. ProblemSolverParams
+17. RegionCircuitParams
+
+Public interpretation:
+- ROM governs the fabric behavior through deterministic fixed-point tables.
+- The directory includes neuron, synapse, delay, plasticity, eligibility, modulatory/value, growth, sleep, constraint, problem-solving, and region-circuit parameter classes.
+- Full binary payloads and table values are intentionally not included in this public preview.
+
